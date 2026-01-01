@@ -5,7 +5,7 @@ import (
 	"os"
 )
 
-const appVersion = "0.9.1"
+const appVersion = "0.9.2"
 
 func main() {
 	fmt.Printf("%s v%s (pid=%d)\n", "MetricBridge_OTel", appVersion, os.Getpid())
